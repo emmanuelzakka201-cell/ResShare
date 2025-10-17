@@ -1,4 +1,3 @@
-
 A decentralized autonomous organization (DAO) for pooling and distributing disaster relief equipment and resources through community governance.
 
 ## 🎯 Overview
